@@ -1,0 +1,5 @@
+# BCP Command Reference - No external dependencies required
+# This project uses only Python standard library modules
+
+# Python version requirement
+# Requires Python 3.6 or higher for f-string support and other modern features
